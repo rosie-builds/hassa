@@ -116,3 +116,21 @@ cd android && ./gradlew assembleDebug
 ## الإصدار
 
 1.0.0 — ديسمبر 2026.
+
+## لقطات من التطبيق | Screenshots
+
+لقطات واجهة من بيانات تجريبية فقط. أسماء الطلاب وبيانات التواصل لا تظهر في الصور المعروضة هنا.
+
+*Screenshots show the product UI with demo data only. Student names and contact details are not shown in these images.*
+
+![لوحة اليوم الفارغة](screenshots/02-dashboard-empty.png)
+
+*لوحة اليوم قبل إضافة بيانات، مع إجراءات سريعة ومؤشرات فارغة.*
+
+![مجموعة دراسية](screenshots/03-group-created.png)
+
+*قائمة المجموعات بعد إضافة مجموعة دراسية تجريبية.*
+
+![ملخص الامتحان](screenshots/08-exams.png)
+
+*ملخص امتحان ونتائجه الإجمالية دون عرض أسماء الطلاب.*
